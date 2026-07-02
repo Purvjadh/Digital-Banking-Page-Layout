@@ -1,0 +1,28 @@
+
+.why__choose__digitalbank{
+    background-color: var(--clr-gray-100);
+    padding-bottom: clamp(3rem,4vw,5rem);
+    padding-top: clamp(3rem,4vw,5rem);
+}
+
+.why__choose__digitalbank div:first-child{
+    gap:0.725rem;
+}
+
+
+.why__choose__digitalbank img{
+    max-width: 50px;
+}
+
+.title{
+    color:var(--clr-blue-950);
+    font-weight: var(--fw-light);
+}
+
+.why__choose__digitalbank img{
+  justify-content: center;
+}
+
+.why__choose__digitalbank article{
+    gap:0.725rem;
+}

@@ -1,0 +1,24 @@
+.nav__icon{
+    display:flex;
+    flex-direction: row;
+    justify-content:space-between;
+    padding: 1rem;
+    
+}
+
+.nav__bar--links{
+    display: none;
+     
+}
+
+.nav__desktop--links{
+    list-style: none;
+}
+
+/* .request__invite--btn{
+    display: none;
+} */
+
+.nav-btn{
+     display: none;
+}
