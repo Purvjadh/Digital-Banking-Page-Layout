@@ -26,7 +26,7 @@ The layout is mobile-first and scales up to desktop using Flexbox and media quer
 ---
 
 ## Screenshot
-![Digital Banking Page Layout](./screenshot.png)
+![Digital Banking Page Layout](./digitalbank-landing-page-master/design/screenshot.png)
 
 ---
 
